@@ -34,6 +34,9 @@ export default function Footer() {
                     <a href="mailto:info@roodjongeren.nl" className="hover:underline">
                         info@roodjongeren.nl
                     </a>
+                    <a href="https://mijn.roodjongeren.nl/gegevens" className="hover:underline">
+                        Lidmaatschap wijzigen
+                    </a>
                     <p>KVK: 24349986</p>
                     <p>
                         IBAN:{" "}
