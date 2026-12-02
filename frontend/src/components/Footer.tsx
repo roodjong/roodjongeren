@@ -35,6 +35,9 @@ export default function Footer() {
                         info@roodjongeren.nl
                     </a>
                     <a href="https://mijn.roodjongeren.nl/gegevens" className="hover:underline">
+                        Wijzig lidmaatschap
+                    </a>
+                    <a href="https://mijn.roodjongeren.nl/gegevens" className="hover:underline">
                         Lidmaatschap wijzigen
                     </a>
                     <p>KVK: 24349986</p>
